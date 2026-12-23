@@ -341,43 +341,6 @@ label span {
 }
 
 /* App feature pages (Focus Laser, Memory Pirates) */
-/* Home page "coming soon" tag, sized and styled to match the App Store
-   badge: 160px wide at the badge's 119.66:40 ratio, black with a grey rim. */
-.store-badge {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    width: 160px;
-    max-width: 40%;
-    aspect-ratio: 119.66 / 40;
-    box-sizing: border-box;
-    padding: 0 0.9em;
-    margin-bottom: 0.5em;
-    background-color: #000;
-    color: #fff;
-    border: 1px solid #a6a6a6;
-    border-radius: 11px;
-    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-    line-height: 1.05;
-}
-
-.store-badge-small {
-    font-size: 11px;
-    letter-spacing: 0.02em;
-}
-
-.store-badge-large {
-    font-size: 22px;
-    font-weight: 500;
-    letter-spacing: -0.01em;
-}
-
-@media (max-width: 575px) {
-    .store-badge {
-        max-width: 60%;
-    }
-}
-
 .lede {
     font-size: 1.15em;
 }
@@ -478,7 +441,6 @@ article aside {
     padding-bottom: 2em; /* room for the hanging caption */
 }
 
-.feature-row > .store-badge,
 .feature-row > .app-store-badge-link {
     flex: 0 0 auto;
     width: 160px;
@@ -498,7 +460,6 @@ article aside {
     }
 
     /* Phones: bullets, then icon and caption, then badge, centred */
-    .feature-row > .store-badge,
     .feature-row > .app-store-badge-link {
         order: 1;
         max-width: 60%;
@@ -892,6 +853,12 @@ article aside {
    the chest and title centred when the wide banner crops top and bottom */
 .parallax-image-mp-support {
     object-position: 50% 50%;
+}
+
+/* Focus Laser banner: keep the laser line centred in the part of the banner
+   that shows above the content card */
+.parallax-image-focus-laser {
+    object-position: 50% 40%;
 }
 
 /* Home banner (Jellyfish2.png): keep the jellyfish's body in view */
